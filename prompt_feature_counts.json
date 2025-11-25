@@ -1,0 +1,23 @@
+{
+  "environment": 30,
+  "tools": 46,
+  "capabilities": 22,
+  "workflow": 16,
+  "security": 19,
+  "response": 51,
+  "style": 33,
+  "testing": 22,
+  "coding": 44,
+  "context": 47,
+  "examples": 39,
+  "role": 17,
+  "objective": 9,
+  "constraints": 11,
+  "guardrails": 1,
+  "safety": 9,
+  "memory": 14,
+  "identity": 12,
+  "autonomy": 2,
+  "planner": 2,
+  "datasets": 1
+}
